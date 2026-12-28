@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Student records dashboard">
+  <title>StudentSphere | Student Records</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <main class="container">
+    <header class="topbar">
+      <a class="brand" href="index.html"><span class="brand-mark">🎓</span><span>Student<span class="brand-light">Sphere</span></span></a>
+      <nav class="top-actions">
+        <a class="nav-link active" href="index.html">Students</a>
+        <a class="button button-primary" href="register.html"><span>＋</span> Add student</a>
+      </nav>
+    </header>
+
+    <section class="hero hero-compact">
+      <div>
+        <p class="eyebrow">STUDENT MANAGEMENT</p>
+        <h1>Student <span>records</span></h1>
+        <p class="hero-copy">View, search and manage registered student information.</p>
+      </div>
+      <div class="hero-icon" aria-hidden="true">☘︎</div>
+    </section>
+
+    <div id="notice" class="notice" role="status" aria-live="polite"></div>
+
+    <section class="panel records-panel">
+      <div class="panel-heading records-heading">
+        <div><p class="eyebrow">DATABASE RECORDS</p><h2>Registered students</h2></div>
+        <button id="refreshButton" class="icon-button" type="button" title="Refresh records" aria-label="Refresh records">↻</button>
+      </div>
+      <div class="toolbar">
+        <label class="search-wrap"><span>⌕</span><input id="searchInput" type="search" placeholder="Search by name, email, phone or course..." aria-label="Search students"></label>
+        <a class="button button-primary" href="register.html"><span>＋</span> Register student</a>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead><tr><th>STUDENT</th><th>COURSE</th><th>PHONE</th><th>REGISTERED</th><th>ACTION</th></tr></thead>
+          <tbody id="studentTableBody"><tr><td colspan="5" class="empty-state">Loading student records...</td></tr></tbody>
+        </table>
+      </div>
+      <div class="records-footer"><span id="recordCount">Loading records...</span><span>Student records</span></div>
+    </section>
+    <footer>Student Registration Application <span>•</span> AWS EC2 + Amazon RDS for MySQL</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
