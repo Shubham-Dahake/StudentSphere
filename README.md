@@ -103,7 +103,9 @@ Created an EC2 instance using Amazon Linux 2023.
 
 **Screenshot:**
 
-![EC2 Instance](screenshots/ec2-instance.png)
+![EC2 Instance]
+<img width="1916" height="1078" alt="Screenshot 2026-12-29 122005" src="https://github.com/user-attachments/assets/c2266412-9b85-415f-8968-8bef4c7eb8a9" />
+
 
 ### 2. Amazon RDS Configuration
 
@@ -124,7 +126,10 @@ The RDS database is used to store student registration information.
 
 **Screenshot:**
 
-![RDS Database](screenshots/rds-database.png)
+![RDS Database]<img width="1917" height="1068" alt="Screenshot 2026-12-29 121419" src="https://github.com/user-attachments/assets/b7d825e6-bdaa-49a9-911e-fee6b8caa567" />
+
+<img width="1917" height="1076" alt="Screenshot 2026-12-29 121515" src="https://github.com/user-attachments/assets/d3589d87-2ca4-4398-bc12-2fa9e0537553" />
+
 
 ### 3. Security Group Configuration
 
@@ -145,11 +150,8 @@ Security groups were configured to allow communication between users, EC2 and RD
 
 The RDS database accepts MySQL connections from the EC2 security group instead of allowing database access from the entire internet.
 
-**Screenshots:**
 
-![EC2 Security Group](screenshots/ec2-security-group.png)
 
-![RDS Security Group](screenshots/rds-security-group.png)
 
 ---
 
