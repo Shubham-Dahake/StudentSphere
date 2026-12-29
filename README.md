@@ -378,13 +378,9 @@ The dashboard displays registered student records and provides search and delete
 
 <img width="1917" height="1078" alt="Screenshot 2026-12-28 155420" src="https://github.com/user-attachments/assets/eb7d724c-2ba4-49a0-b1d2-bdcf5b5f5338" />
 
-### 3. Successful Student Registration
 
-Submitted student information through the registration form.
 
-![Successful Registration](screenshots/successful-registration.png)
-
-### 4. Database Records
+### 3. Database Records
 
 Verified that the submitted student information was stored in the Amazon RDS MySQL database.
 
