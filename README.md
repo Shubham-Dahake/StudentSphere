@@ -5,7 +5,16 @@ A student registration and management web application deployed on **Amazon EC2**
 This project was completed as part of **AWS Project Assignment – Set 1, Question 3**.
 
 ---
+## 📌 Project Assignment
 
+**AWS Project Assignment – Set 1**
+
+**Question 3:**
+
+Deploy a student registration application using Amazon EC2 and Amazon RDS. Configure the EC2 web server and an RDS MySQL database, establish secure connectivity between them, store student records in the database, and demonstrate successful data insertion and retrieval.
+
+**Status:** Completed
+---
 ## 📌 Project Overview
 
 The objective of this project was to deploy a student registration application using Amazon EC2 and Amazon RDS. The EC2 instance hosts the web application, while Amazon RDS stores student records securely.
@@ -456,17 +465,6 @@ Through this project, I gained practical experience in:
 - Verifying database connectivity and stored student records.
 - Testing a deployed application through a public IP address.
 
----
-
-## 📌 Project Assignment
-
-**AWS Project Assignment – Set 1**
-
-**Question 3:**
-
-Deploy a student registration application using Amazon EC2 and Amazon RDS. Configure the EC2 web server and an RDS MySQL database, establish secure connectivity between them, store student records in the database, and demonstrate successful data insertion and retrieval.
-
-**Status:** Completed
 
 ---
 
