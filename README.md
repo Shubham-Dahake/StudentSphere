@@ -65,19 +65,7 @@ The database stores the following information:
 
 ## 🏗️ Architecture Diagram
 
-The application follows a simple two-tier deployment architecture.
-
-```mermaid
-flowchart TD
-    A[User / Web Browser] -->|HTTP - Port 80| B[Amazon EC2]
-    B --> C[Apache Web Server]
-    C --> D[PHP Application]
-    D -->|PDO / MySQL - Port 3306| E[Amazon RDS MySQL]
-    E --> F[(student_db)]
-    F --> G[students Table]
-    G --> D
-    D -->|Student Records| A
-```
+<img width="1536" height="1024" alt="StudentSphere AWS Two-Tier Architecture" src="https://github.com/user-attachments/assets/f5ee836c-7a3a-4f69-a87f-cbd10d3c598c" />
 
 ### Architecture Explanation
 
@@ -88,9 +76,6 @@ flowchart TD
 5. Student information is stored in the MySQL database.
 6. The application retrieves student records and displays them on the website.
 
-**Suggested screenshot:**
-
-![AWS Architecture Diagram](screenshots/aws-architecture.png)
 
 ---
 
@@ -385,13 +370,13 @@ http://YOUR_EC2_PUBLIC_IP/
 
 The registration form collects student information, including name, email, phone number, date of birth, gender, course and address.
 
-![Student Registration Page](screenshots/registration-page.png)
+<img width="1721" height="1028" alt="Screenshot 2026-12-28 154721" src="https://github.com/user-attachments/assets/79e9b3ce-dec0-4267-8375-ee30a22a7d8d" />
 
 ### 2. Student Records Dashboard
 
 The dashboard displays registered student records and provides search and delete functionality.
 
-![Student Records Dashboard](screenshots/student-dashboard.png)
+<img width="1917" height="1078" alt="Screenshot 2026-12-28 155420" src="https://github.com/user-attachments/assets/eb7d724c-2ba4-49a0-b1d2-bdcf5b5f5338" />
 
 ### 3. Successful Student Registration
 
@@ -403,13 +388,8 @@ Submitted student information through the registration form.
 
 Verified that the submitted student information was stored in the Amazon RDS MySQL database.
 
-![Database Student Records](screenshots/database-records.png)
+<img width="1882" height="645" alt="Screenshot 2026-12-28 155833" src="https://github.com/user-attachments/assets/311ce1d8-7cf0-44e4-80db-8cd6d0e4aced" />
 
-### 5. Multiple Student Records
-
-Tested the application by registering multiple students and verifying their records on the dashboard.
-
-![Multiple Student Records](screenshots/multiple-student-records.png)
 
 ---
 
